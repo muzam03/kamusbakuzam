@@ -1,0 +1,2 @@
+# kamusbakuzam
+kamus baku
